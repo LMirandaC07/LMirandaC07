@@ -1,10 +1,6 @@
 # Luis Gustavo Miranda
 
-**Estudante de Análise e Desenvolvimento de Sistemas na UCB | Backend com Java e Spring Boot**
-
-Desenvolvo APIs REST com foco em regras de negócio, bancos relacionais e testes de integração. Também construo interfaces web e exploro IA aplicada com Python.
-
-Busco meu primeiro estágio em desenvolvimento de software, com foco em backend e abertura para atuar como full stack.
+Estudante de Análise e Desenvolvimento de Sistemas na UCB. Desenvolvo APIs REST com Java e Spring Boot, com foco em regras de negócio, bancos relacionais e testes de integração. Busco meu primeiro estágio em desenvolvimento de software, com preferência por backend e abertura para atuar como full stack.
 
 [LinkedIn](https://www.linkedin.com/in/gustavomirandac/) · [E-mail](mailto:ymirandex@gmail.com)
 
@@ -15,8 +11,13 @@ API de gestão para uma clínica veterinária. Usei uma restrição no PostgreSQ
 
 **Stack:** Java 21, Spring Boot, PostgreSQL, Flyway e Docker Compose.
 
+### FinanceApp · [API](https://github.com/LMirandaC07/financeiro-api) / [Front-end](https://github.com/LMirandaC07/financeiro-front)
+Aplicação de controle financeiro pessoal com autenticação via JWT (Spring Security), registro de receitas e despesas por categoria e painel de saldo.
+
+**Stack:** Java, Spring Boot, Spring Security, MySQL e React.
+
 ### [NLP Engineering Lab](https://github.com/LMirandaC07/nlp-engineering-lab)
-Assistente de demonstração para uma clínica fictícia. Recupera informações de uma base de conhecimento em português e usa regras para simular agendamentos. Comparei a busca por TF-IDF e por embeddings em uma avaliação automatizada.
+Assistente de demonstração para uma clínica fictícia. Recupera informações de uma base de conhecimento em português e usa regras para simular agendamentos. Comparei a busca por TF-IDF e por embeddings em um conjunto de teste com 10 consultas sintéticas. O TF-IDF obteve 90% de acurácia por caso, frente a 70% com embeddings.
 
 **Stack:** Python, FastAPI e pytest.
 
@@ -24,8 +25,3 @@ Assistente de demonstração para uma clínica fictícia. Recupera informações
 Projeto técnico que integra emissão de notas fiscais e baixa de estoque via HTTP. Separei faturamento e estoque em duas APIs, cada uma com seu próprio banco.
 
 **Stack:** C#, .NET 8, Angular e SQL Server.
-
-### FinanceApp · [API](https://github.com/LMirandaC07/financeiro-api) / [Front-end](https://github.com/LMirandaC07/financeiro-front)
-Aplicação de controle financeiro pessoal com autenticação, registro de receitas e despesas por categoria e painel de saldo.
-
-**Stack:** Java, Spring Boot, Spring Security, MySQL e React.
