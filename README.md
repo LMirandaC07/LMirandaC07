@@ -2,7 +2,11 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas na UCB. Desenvolvo APIs REST com Java e Spring Boot, com foco em regras de negócio, bancos relacionais e testes de integração. Busco meu primeiro estágio em desenvolvimento de software, com preferência por backend e abertura para atuar como full stack.
 
-[LinkedIn](https://www.linkedin.com/in/gustavomirandac/) · [E-mail](mailto:ymirandex@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-26364A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavomirandac/) [![E-mail](https://img.shields.io/badge/E-mail-26364A?style=flat-square&logo=gmail&logoColor=white)](mailto:ymirandex@gmail.com)
+
+## Tecnologias principais
+
+![Java](https://img.shields.io/badge/Java-26364A?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-26364A?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26364A?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-26364A?style=flat-square&logo=docker&logoColor=white)
 
 ## Projetos em destaque
 
@@ -11,7 +15,9 @@ API de gestão para uma clínica veterinária. Usei uma restrição no PostgreSQ
 
 **Stack:** Java 21, Spring Boot, PostgreSQL, Flyway e Docker Compose.
 
-### FinanceApp · [API](https://github.com/LMirandaC07/financeiro-api) / [Front-end](https://github.com/LMirandaC07/financeiro-front)
+### FinanceApp
+[API](https://github.com/LMirandaC07/financeiro-api) · [Front-end](https://github.com/LMirandaC07/financeiro-front)
+
 Aplicação de controle financeiro pessoal com autenticação via JWT (Spring Security), registro de receitas e despesas por categoria e painel de saldo.
 
 **Stack:** Java, Spring Boot, Spring Security, MySQL e React.
