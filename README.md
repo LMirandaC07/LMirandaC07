@@ -1,6 +1,6 @@
 # Luis Gustavo Miranda
 
-Estudante de Análise e Desenvolvimento de Sistemas na UCB. Desenvolvo APIs REST com Java, Spring Boot e Python, com foco em regras de negócio, bancos relacionais e testes de integração. Busco estágio em desenvolvimento de software, dados/IA ou ambientes corporativos, com preferência por backend e abertura para atuar como full stack.
+Estudante de Análise e Desenvolvimento de Sistemas na UCB. Desenvolvo APIs REST e aplicações full stack com Java, Spring Boot, Python e React, com foco em regras de negócio bem estruturadas, bancos relacionais, testes de integração e integração com Inteligência Artificial. Também exploro ambientes corporativos (IBM Z) e computação em nuvem (AWS).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-26364A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavomirandac/) [![E-mail](https://img.shields.io/badge/E-mail-26364A?style=flat-square&logo=gmail&logoColor=white)](mailto:ymirandex@gmail.com)
 
